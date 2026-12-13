@@ -88,6 +88,7 @@ gradle wrapper
 ```bash
 ./gradlew run
 ```
+![Benchmark](Benchmark.png)
 
 Також підтримується передача кастомних параметрів `<warmupRequests> <executionRequests> <platformPoolSize>`:
 
